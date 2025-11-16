@@ -50,8 +50,8 @@ android {
 
     buildTypes {
         getByName("release") {
-            isMinifyEnabled = true          // or true + R8 config if you want
-            isShrinkResources = true
+            isMinifyEnabled = false          // or true + R8 config if you want
+            isShrinkResources = false
             signingConfig = signingConfigs.getByName("release")
         }
     }
